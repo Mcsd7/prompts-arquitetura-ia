@@ -23,7 +23,17 @@ Entregue os dados organizados nos seguintes tópicos técnicos (apenas engenhari
 3. Estrutura de Dados e Física: Como a engine organiza entidades no mundo (ex: sistema de coordenadas XYZ, matriz de câmera/ViewMatrix, hierarquia de ossos/Skeleton, sistema de movimento/Transform e TimeScale).
 4. Gerenciamento de Estado: Como variáveis críticas (como vida, energia, velocidade e posição) costumam ser estruturadas na memória dessa engine (ex: classes PlayerController, ponteiros em cadeia, floats/integers).
 
-Seja direto, técnico e detalhado.Atue como um Desenvolvedor Sênior de Engines C++/C# e Especialista em Estruturas de Dados em Tempo Real.
+Seja direto, técnico e detalhado.
+```
+
+---
+
+## Etapa 2 — Chat 2 (Implementação Didática)
+
+*Abra um novo chat e cole a resposta técnica da Etapa 1 no espaço indicado.*
+
+```text
+Atue como um Desenvolvedor Sênior de Engines C++/C# e Especialista em Estruturas de Dados em Tempo Real.
 
 Com base exclusivamente nas especificações técnicas de arquitetura e engine abaixo (sem associar a nenhum produto comercial), escreva exemplos didáticos e estruturados de código em [ESCOLHA: C++ / Lua / Python] para estudar e testar essas estruturas em um ambiente local próprio.
 
